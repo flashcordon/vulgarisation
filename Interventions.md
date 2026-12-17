@@ -231,6 +231,7 @@
 
 # Conférences
 
+- Les odeurs du cosmos - Albiréo 95, décembre 2026
 - Présentation de Sanctuary on the Moon à l'Assemblée Générale des Nations Unies (FOSD) - novembre 2026
 - Le Big Bang : et après ? Et avant ? - Festival d'astronomie de Fleurance, août 2026
 - Sommes-nous seuls ? - Festival d'astronomie de Fleurance, août 2026
