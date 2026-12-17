@@ -398,6 +398,8 @@
 
 # Tables rondes 
 
+- [Violences sexuelles et masculinités avec Florence Porcel et Léane Alestra](https://audioblog.arteradio.com/blog/179893/podcast/203471/podcast-violences-sexuelles-et-masculinites-avec-leane-alestra-et-florence-porcel) - Librairie Utopia, Mars 2023
+- [FIACL 2026 - J. Atif - S. Carassou - E. Hazan - La connaissance à l'épreuve de la machine(https://www.youtube.com/watch?v=U6d-rpmo1uo) - We are, novembre 2026
 - Café astro "Les nouveaux instruments de l’astrophysique" - festival de Fleurance, août 2024
 - Café astro "Le côté obscur de l’univers" - festival de Fleurance, août 2024
 - Café astro "La ruée vers la Lune" - festival de Fleurance, août 2024
@@ -431,6 +433,7 @@
 
 # Radio
 
+- [Épisode 6/8 · Un message dans le vide](https://www.radiofrance.fr/franceculture/podcasts/lsd-la-serie-documentaire/un-message-dans-le-vide-4132092) - LSD, L'hypothèse extraterrestre, France Culture, décembre 2026
 - [L’odyssée cosmique de Sébastien Carassou](https://www.radiofrance.fr/franceinter/podcasts/le-temps-d-un-bivouac/le-temps-d-un-bivouac-du-jeudi-02-juillet-2026-8731097) - Le temps d'un bivouac, France Inter, Juillet 2026
 - [Big-Bang : un modèle à tout casser](https://www.radiofrance.fr/franceculture/podcasts/la-science-cqfd/big-bang-un-modele-a-tout-casser-7033373) - La Science CQFD, Mai 2026
 - [Comment réussir ses vacances intergalactiques?](https://www.rfi.fr/fr/podcasts/autour-de-la-question-le-magazine-de-toutes-les-sciences/20251117-comment-r%C3%A9ussir-ses-vacances-intergalactiques) - Autour de la Question, Novembre 2025
