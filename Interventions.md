@@ -232,6 +232,13 @@
 # Conférences
 
 - Présentation de Sanctuary on the Moon à l'Assemblée Générale des Nations Unies (FOSD) - novembre 2026
+- Le Big Bang : et après ? Et avant ? - Festival d'astronomie de Fleurance, août 2026
+- Sommes-nous seuls ? - Festival d'astronomie de Fleurance, août 2026
+- Du Big Bang à nos jours - Festival d'astronomie de Fleurance, août 2026
+- Destination Cosmos - Festival d'astronomie de Fleurance, août 2026
+- La vie secrète des étoiles - Festival d'astronomie de Fleurance, août 2026
+- Balade dans le Système solaire - Festival d'astronomie de Fleurance, août 2026
+- 2000 ans d'astronomie - Festival d'astronomie de Fleurance, août 2026
 - La vie trouve un chemin - Médiathèque de Bayonne, Mycéliades, février 2026
 - Destination cosmos : un voyage touristique à travers l'univers - Albiréo 95, janvier 2026
 - Interstellar : à la croisée de la science et de la science-fiction - Cinéma Studio 31 de Chessy, AlphaLupi, janvier 2026
