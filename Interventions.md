@@ -398,8 +398,7 @@
 
 # Tables rondes 
 
-- [Violences sexuelles et masculinités avec Florence Porcel et Léane Alestra](https://audioblog.arteradio.com/blog/179893/podcast/203471/podcast-violences-sexuelles-et-masculinites-avec-leane-alestra-et-florence-porcel) - Librairie Utopia, Mars 2023
-- [FIACL 2026 - J. Atif - S. Carassou - E. Hazan - La connaissance à l'épreuve de la machine(https://www.youtube.com/watch?v=U6d-rpmo1uo) - We are, novembre 2026
+- [FIACL 2026 - J. Atif - S. Carassou - E. Hazan - La connaissance à l'épreuve de la machine](https://www.youtube.com/watch?v=U6d-rpmo1uo) - We are, novembre 2026
 - Café astro "Les nouveaux instruments de l’astrophysique" - festival de Fleurance, août 2024
 - Café astro "Le côté obscur de l’univers" - festival de Fleurance, août 2024
 - Café astro "La ruée vers la Lune" - festival de Fleurance, août 2024
