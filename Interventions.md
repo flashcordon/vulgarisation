@@ -231,6 +231,7 @@
 
 # Conférences
 
+- Présentation de Sanctuary on the Moon à l'Assemblée Générale des Nations Unies (FOSD) - novembre 2026
 - La vie trouve un chemin - Médiathèque de Bayonne, Mycéliades, février 2026
 - Destination cosmos : un voyage touristique à travers l'univers - Albiréo 95, janvier 2026
 - Interstellar : à la croisée de la science et de la science-fiction - Cinéma Studio 31 de Chessy, AlphaLupi, janvier 2026
